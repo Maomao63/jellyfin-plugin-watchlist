@@ -99,3 +99,12 @@ public class SetItemRequest
     [JsonPropertyName("categoryIds")]
     public List<Guid> CategoryIds { get; set; } = new();
 }
+
+public class ChangeItemsRequest
+{
+    [JsonPropertyName("add")]
+    public List<Guid> Add { get; set; } = new();
+
+    [JsonPropertyName("remove")]
+    public List<Guid> Remove { get; set; } = new();
+}

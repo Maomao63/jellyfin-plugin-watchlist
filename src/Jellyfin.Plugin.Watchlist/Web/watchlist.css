@@ -80,6 +80,11 @@
     color: var(--wlTextMuted);
 }
 
+.wlFinished {
+    padding: .75em 0 1em;
+    color: var(--wlTextMuted);
+}
+
 .wlToolbar {
     display: flex;
     flex-wrap: wrap;

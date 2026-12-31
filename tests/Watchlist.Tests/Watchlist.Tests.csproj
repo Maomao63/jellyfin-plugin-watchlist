@@ -18,6 +18,7 @@
     <!-- Only files without Jellyfin types, so the tests need no server assemblies. -->
     <Compile Include="../../src/Jellyfin.Plugin.Watchlist/Data/Models.cs" Link="Source/Models.cs" />
     <Compile Include="../../src/Jellyfin.Plugin.Watchlist/Data/CategorySync.cs" Link="Source/CategorySync.cs" />
+    <Compile Include="../../src/Jellyfin.Plugin.Watchlist/Data/ListEdits.cs" Link="Source/ListEdits.cs" />
   </ItemGroup>
 
 </Project>

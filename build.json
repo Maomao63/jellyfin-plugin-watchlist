@@ -6,5 +6,5 @@
   "targetAbi": "12.4.0.0",
   "overview": "Your personal watchlist with categories, right on the home screen",
   "description": "Adds a Watchlist tab next to Home and Favorites on the home screen and a bookmark button next to every favorite heart (movies, series, seasons, episodes). Organize what you still want to watch in your own categories. Every user has their own list. Requires the File Transformation plugin.",
-  "changelog": "Watchlist is now developed together with Anime Season and available from two repositories with the same versions: Maomao63/jellyfin-plugin-anime-season and Maomao63/jellyfin-plugin-watchlist. Other plugins on the same server can fill a category of their own; your own categories and items are never touched, and what you remove stays removed."
+  "changelog": "Watch later now hides a series once every episode is watched. It stays on your list and comes back by itself with the next new episode; a line below the list shows it any time. Your own categories always show everything."
 }

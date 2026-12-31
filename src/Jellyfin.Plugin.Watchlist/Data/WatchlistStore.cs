@@ -10,7 +10,7 @@ namespace Jellyfin.Plugin.Watchlist.Data;
 /// </summary>
 public class WatchlistStore
 {
-    public const int MaxNameLength = 60;
+    public const int MaxNameLength = ListEdits.MaxNameLength;
 
     /// <summary>
     /// Stored name of the default category. The web UI shows a translated name instead.

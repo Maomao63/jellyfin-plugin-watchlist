@@ -47,24 +47,13 @@ public class WatchlistController : ControllerBase
             return Unauthorized();
         }
 
-        var name = CleanName(request.Name);
+        var name = ListEdits.CleanName(request.Name);
         if (name is null)
         {
             return BadRequest("Name is missing or too long.");
         }
 
-        Category? created = null;
-        var duplicate = await _store.UpdateAsync(userId, list =>
-        {
-            if (list.Categories.Any(c => string.Equals(c.Name, name, StringComparison.OrdinalIgnoreCase)))
-            {
-                return true;
-            }
-
-            created = new Category { Name = name };
-            list.Categories.Add(created);
-            return false;
-        }).ConfigureAwait(false);
+        var (created, duplicate) = await _store.UpdateAsync(userId, list => ListEdits.Create(list, name)).ConfigureAwait(false);
 
         if (duplicate)
         {
@@ -82,33 +71,13 @@ public class WatchlistController : ControllerBase
             return Unauthorized();
         }
 
-        var name = CleanName(request.Name);
+        var name = ListEdits.CleanName(request.Name);
         if (name is null)
         {
             return BadRequest("Name is missing or too long.");
         }
 
-        var result = await _store.UpdateAsync(userId, list =>
-        {
-            var category = list.Categories.FirstOrDefault(c => c.Id == categoryId);
-            if (category is null)
-            {
-                return StatusCodes.Status404NotFound;
-            }
-
-            if (category.IsDefault)
-            {
-                return StatusCodes.Status400BadRequest;
-            }
-
-            if (list.Categories.Any(c => c.Id != categoryId && string.Equals(c.Name, name, StringComparison.OrdinalIgnoreCase)))
-            {
-                return StatusCodes.Status409Conflict;
-            }
-
-            category.Name = name;
-            return StatusCodes.Status204NoContent;
-        }).ConfigureAwait(false);
+        var result = await _store.UpdateAsync(userId, list => ListEdits.Rename(list, categoryId, name)).ConfigureAwait(false);
 
         return StatusCode(result);
     }
@@ -121,22 +90,7 @@ public class WatchlistController : ControllerBase
             return Unauthorized();
         }
 
-        var result = await _store.UpdateAsync(userId, list =>
-        {
-            var category = list.Categories.FirstOrDefault(c => c.Id == categoryId);
-            if (category is null)
-            {
-                return StatusCodes.Status404NotFound;
-            }
-
-            if (category.IsDefault)
-            {
-                return StatusCodes.Status400BadRequest;
-            }
-
-            list.Categories.Remove(category);
-            return StatusCodes.Status204NoContent;
-        }).ConfigureAwait(false);
+        var result = await _store.UpdateAsync(userId, list => ListEdits.Delete(list, categoryId)).ConfigureAwait(false);
 
         return StatusCode(result);
     }
@@ -263,12 +217,6 @@ public class WatchlistController : ControllerBase
 
         Response.Headers.CacheControl = "public, max-age=3600";
         return File(stream, contentType + "; charset=utf-8");
-    }
-
-    private static string? CleanName(string? name)
-    {
-        var trimmed = name?.Trim();
-        return string.IsNullOrEmpty(trimmed) || trimmed.Length > WatchlistStore.MaxNameLength ? null : trimmed;
     }
 
     private bool TryGetUserId(out Guid userId)

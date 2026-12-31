@@ -26,6 +26,9 @@
             loading: 'Loading watchlist …',
             all: 'All',
             hidePlayed: 'Hide watched',
+            finishedHidden: "Finished series hidden: {0}",
+            showFinished: "Show",
+            hideFinished: "Hide finished series",
             sortNewest: 'Recently added',
             sortOldest: 'First added',
             sortTitle: 'Title A–Z',
@@ -71,6 +74,9 @@
             loading: 'Merkliste wird geladen …',
             all: 'Alle',
             hidePlayed: 'Gesehene ausblenden',
+            finishedHidden: "Fertig gesehene Serien ausgeblendet: {0}",
+            showFinished: "Anzeigen",
+            hideFinished: "Fertige Serien ausblenden",
             sortNewest: 'Zuletzt hinzugefügt',
             sortOldest: 'Zuerst hinzugefügt',
             sortTitle: 'Titel A–Z',
@@ -116,6 +122,9 @@
             loading: "Chargement de la liste …",
             all: "Tout",
             hidePlayed: "Masquer les vus",
+            finishedHidden: "Séries terminées masquées : {0}",
+            showFinished: "Afficher",
+            hideFinished: "Masquer les séries terminées",
             sortNewest: "Ajoutés récemment",
             sortOldest: "Ajoutés en premier",
             sortTitle: "Titre A–Z",
@@ -161,6 +170,9 @@
             loading: "Cargando la lista …",
             all: "Todo",
             hidePlayed: "Ocultar vistos",
+            finishedHidden: "Series terminadas ocultas: {0}",
+            showFinished: "Mostrar",
+            hideFinished: "Ocultar series terminadas",
             sortNewest: "Añadidos recientemente",
             sortOldest: "Añadidos primero",
             sortTitle: "Título A–Z",
@@ -206,6 +218,9 @@
             loading: "Caricamento della lista …",
             all: "Tutto",
             hidePlayed: "Nascondi visti",
+            finishedHidden: "Serie completate nascoste: {0}",
+            showFinished: "Mostra",
+            hideFinished: "Nascondi serie completate",
             sortNewest: "Aggiunti di recente",
             sortOldest: "Aggiunti per primi",
             sortTitle: "Titolo A–Z",
@@ -251,6 +266,9 @@
             loading: "Kijklijst laden …",
             all: "Alles",
             hidePlayed: "Bekeken verbergen",
+            finishedHidden: "Afgekeken series verborgen: {0}",
+            showFinished: "Tonen",
+            hideFinished: "Afgekeken series verbergen",
             sortNewest: "Recent toegevoegd",
             sortOldest: "Eerst toegevoegd",
             sortTitle: "Titel A–Z",
@@ -296,6 +314,9 @@
             loading: "Carregando a lista …",
             all: "Tudo",
             hidePlayed: "Ocultar assistidos",
+            finishedHidden: "Séries concluídas ocultas: {0}",
+            showFinished: "Mostrar",
+            hideFinished: "Ocultar séries concluídas",
             sortNewest: "Adicionados recentemente",
             sortOldest: "Adicionados primeiro",
             sortTitle: "Título A–Z",
@@ -341,6 +362,9 @@
             loading: "Wczytywanie listy …",
             all: "Wszystko",
             hidePlayed: "Ukryj obejrzane",
+            finishedHidden: "Ukryte obejrzane seriale: {0}",
+            showFinished: "Pokaż",
+            hideFinished: "Ukryj obejrzane seriale",
             sortNewest: "Ostatnio dodane",
             sortOldest: "Najdawniej dodane",
             sortTitle: "Tytuł A–Z",
@@ -386,6 +410,9 @@
             loading: "Läser in listan …",
             all: "Alla",
             hidePlayed: "Dölj sedda",
+            finishedHidden: "Färdigsedda serier dolda: {0}",
+            showFinished: "Visa",
+            hideFinished: "Dölj färdigsedda serier",
             sortNewest: "Senast tillagda",
             sortOldest: "Först tillagda",
             sortTitle: "Titel A–Ö",
@@ -431,6 +458,9 @@
             loading: "Indlæser listen …",
             all: "Alle",
             hidePlayed: "Skjul sete",
+            finishedHidden: "Færdigsete serier skjult: {0}",
+            showFinished: "Vis",
+            hideFinished: "Skjul færdigsete serier",
             sortNewest: "Senest tilføjet",
             sortOldest: "Først tilføjet",
             sortTitle: "Titel A–Å",
@@ -476,6 +506,9 @@
             loading: "Laster inn listen …",
             all: "Alle",
             hidePlayed: "Skjul sette",
+            finishedHidden: "Ferdigsette serier skjult: {0}",
+            showFinished: "Vis",
+            hideFinished: "Skjul ferdigsette serier",
             sortNewest: "Sist lagt til",
             sortOldest: "Først lagt til",
             sortTitle: "Tittel A–Å",
@@ -521,6 +554,9 @@
             loading: "Načítání seznamu …",
             all: "Vše",
             hidePlayed: "Skrýt zhlédnuté",
+            finishedHidden: "Skryté dokoukané seriály: {0}",
+            showFinished: "Zobrazit",
+            hideFinished: "Skrýt dokoukané seriály",
             sortNewest: "Naposledy přidané",
             sortOldest: "Nejdříve přidané",
             sortTitle: "Název A–Z",
@@ -566,6 +602,9 @@
             loading: "Загрузка списка …",
             all: "Все",
             hidePlayed: "Скрыть просмотренное",
+            finishedHidden: "Скрыто досмотренных сериалов: {0}",
+            showFinished: "Показать",
+            hideFinished: "Скрыть досмотренные сериалы",
             sortNewest: "Недавно добавленные",
             sortOldest: "Добавленные первыми",
             sortTitle: "Название А–Я",
@@ -611,6 +650,9 @@
             loading: "Завантаження списку …",
             all: "Усе",
             hidePlayed: "Приховати переглянуте",
+            finishedHidden: "Приховано переглянутих серіалів: {0}",
+            showFinished: "Показати",
+            hideFinished: "Приховати переглянуті серіали",
             sortNewest: "Нещодавно додані",
             sortOldest: "Додані першими",
             sortTitle: "Назва А–Я",
@@ -656,6 +698,9 @@
             loading: "İzleme listesi yükleniyor …",
             all: "Tümü",
             hidePlayed: "İzlenenleri gizle",
+            finishedHidden: "Gizlenen bitirilmiş diziler: {0}",
+            showFinished: "Göster",
+            hideFinished: "Bitirilmiş dizileri gizle",
             sortNewest: "Son eklenenler",
             sortOldest: "İlk eklenenler",
             sortTitle: "Başlık A–Z",
@@ -701,6 +746,9 @@
             loading: "ウォッチリストを読み込み中 …",
             all: "すべて",
             hidePlayed: "視聴済みを非表示",
+            finishedHidden: "視聴完了のシリーズを非表示中: {0}",
+            showFinished: "表示",
+            hideFinished: "視聴完了のシリーズを隠す",
             sortNewest: "追加が新しい順",
             sortOldest: "追加が古い順",
             sortTitle: "タイトル順",
@@ -746,6 +794,9 @@
             loading: "시청 목록을 불러오는 중 …",
             all: "전체",
             hidePlayed: "시청한 항목 숨기기",
+            finishedHidden: "숨긴 시청 완료 시리즈: {0}",
+            showFinished: "표시",
+            hideFinished: "시청 완료 시리즈 숨기기",
             sortNewest: "최근 추가순",
             sortOldest: "오래된 추가순",
             sortTitle: "제목순",
@@ -791,6 +842,9 @@
             loading: "正在加载待看清单 …",
             all: "全部",
             hidePlayed: "隐藏已看",
+            finishedHidden: "已隐藏看完的剧集：{0}",
+            showFinished: "显示",
+            hideFinished: "隐藏看完的剧集",
             sortNewest: "最近添加",
             sortOldest: "最早添加",
             sortTitle: "按标题",
@@ -836,6 +890,9 @@
             loading: "正在載入待看清單 …",
             all: "全部",
             hidePlayed: "隱藏已看",
+            finishedHidden: "已隱藏看完的劇集：{0}",
+            showFinished: "顯示",
+            hideFinished: "隱藏看完的劇集",
             sortNewest: "最近加入",
             sortOldest: "最早加入",
             sortTitle: "依標題",
@@ -890,6 +947,7 @@
         loading: null,
         filter: 'all',
         manage: false,
+        showFinished: false,     // finished series in the default category, until the page is loaded again
         lastPopstate: 0,
         urlOpened: null,
         seriesOf: new Map(),     // itemId -> seriesId of an episode ('' = not an episode / unknown)
@@ -1544,10 +1602,33 @@
         return list;
     }
 
-    function visibleEntries(cat, items) {
-        return sortEntries(cat.items.filter(function (e) {
+    // The default category is about what is still to be watched: a series leaves it once every episode is watched
+    // and comes back by itself with the next new one. It stays on the list all the time.
+    function isFinished(cat, item) {
+        return !!cat.isDefault && (item.Type === 'Series' || item.Type === 'Season') && !!(item.UserData && item.UserData.Played);
+    }
+
+    // What counts for a category: items that still exist, without hidden finished series
+    function countedEntries(cat, items) {
+        return cat.items.filter(function (e) {
             var item = items.get(normId(e.itemId));
-            if (!item) return false;
+            return !!item && (state.showFinished || !isFinished(cat, item));
+        });
+    }
+
+    function finishedHtml(cat, items) {
+        var n = prefs.hidePlayed ? 0 : cat.items.filter(function (e) {
+            var item = items.get(normId(e.itemId));
+            return !!item && isFinished(cat, item);
+        }).length;
+        if (!n) return '';
+        return '<div class="wlFinished">' + (state.showFinished ? '' : esc(t('finishedHidden', n)) + ' ') +
+            '<button type="button" class="wlMore" data-wl-action="finished">' + esc(t(state.showFinished ? 'hideFinished' : 'showFinished')) + '</button></div>';
+    }
+
+    function visibleEntries(cat, items) {
+        return sortEntries(countedEntries(cat, items).filter(function (e) {
+            var item = items.get(normId(e.itemId));
             return !(prefs.hidePlayed && item.UserData && item.UserData.Played);
         }), items);
     }
@@ -1671,10 +1752,12 @@
         var cats = state.list.categories;
         if (state.filter !== 'all' && !cats.some(function (c) { return c.id === state.filter; })) state.filter = 'all';
 
-        var total = Array.from(state.itemCats.keys()).filter(function (id) { return items.has(id); }).length;
+        var counted = new Set();
+        cats.forEach(function (c) { countedEntries(c, items).forEach(function (e) { counted.add(normId(e.itemId)); }); });
+        var total = counted.size;
         var chips = '<button type="button" class="wlChip' + (state.filter === 'all' ? ' wlChip-on' : '') + '" data-wl-filter="all">' + esc(t('all')) + ' <span>' + total + '</span></button>' +
             cats.map(function (c) {
-                var n = c.items.filter(function (e) { return items.has(normId(e.itemId)); }).length;
+                var n = countedEntries(c, items).length;
                 return '<button type="button" class="wlChip' + (state.filter === c.id ? ' wlChip-on' : '') + '" data-wl-filter="' + esc(c.id) + '">' + esc(catName(c)) + ' <span>' + n + '</span></button>';
             }).join('');
 
@@ -1710,14 +1793,15 @@
                     (entries.length
                         ? entriesHtml(cat, entries, items, PREVIEW_LIMIT)
                         : '<div class="wlEmptySmall">' + esc(t('emptySection')) + '</div>') +
+                    finishedHtml(cat, items) +
                     '</section>';
             }).join('');
         } else {
             var cat = cats.filter(function (c) { return c.id === state.filter; })[0];
             var entries = visibleEntries(cat, items);
-            body = entries.length
+            body = (entries.length
                 ? entriesHtml(cat, entries, items)
-                : '<div class="wlEmpty">' + esc(t('emptyCategory', catName(cat))) + '</div>';
+                : '<div class="wlEmpty">' + esc(t('emptyCategory', catName(cat))) + '</div>') + finishedHtml(cat, items);
         }
 
         content.innerHTML = '<div class="wlPage">' + toolbar + manage + body + '</div>';
@@ -1757,6 +1841,9 @@
             rerenderTab();
         } else if (el.getAttribute('data-wl-action') === 'manage') {
             state.manage = !state.manage;
+            rerenderTab();
+        } else if (el.getAttribute('data-wl-action') === 'finished') {
+            state.showFinished = !state.showFinished;
             rerenderTab();
         } else if (el.hasAttribute('data-wl-edit')) {
             openDialog(el.getAttribute('data-wl-edit'));
