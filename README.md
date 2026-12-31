@@ -85,7 +85,7 @@ Watchlist switches automatically to the display language each user has chosen in
 English · Deutsch · Français · Español · Italiano · Nederlands · Português · Polski · Svenska · Dansk · Norsk ·
 Čeština · Русский · Українська · Türkçe · 日本語 · 한국어 · 简体中文 · 繁體中文
 
-Spotted a clumsy translation or missing your language? Open an [issue](https://github.com/Maomao63/jellyfin-plugin-watchlist/issues) –
+Spotted a clumsy translation or missing your language? Open an [issue](https://github.com/Maomao63/jellyfin-plugin-anime-season/issues) –
 all texts live in one place at the top of
 [`watchlist.js`](src/Jellyfin.Plugin.Watchlist/Web/watchlist.js).
 
@@ -120,6 +120,10 @@ Updating the plugin keeps your data.
 - Reload the page without cache: <kbd>Ctrl</kbd>+<kbd>F5</kbd> (macOS: <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd>)
 </details>
 
+## 🧪 Together with Anime Season
+
+Watchlist is developed in [jellyfin-plugin-anime-season](https://github.com/Maomao63/jellyfin-plugin-anime-season), next to a plugin that shows the current anime season. This repository offers Watchlist on its own: every new version arrives here automatically and is exactly the same. Use one of the two repositories in Jellyfin, not both.
+
 ## 🛠️ For developers
 
 <details>
@@ -129,7 +133,6 @@ Requires the .NET 10 SDK.
 
 ```bash
 ./build.sh      # -> dist/watchlist_<version>.zip
-./release.sh    # maintainers: GitHub release + manifest.json update
 ```
 </details>
 
@@ -151,7 +154,7 @@ All endpoints require a signed-in user and only touch that user's list.
 
 ## 💬 Feedback
 
-Found a bug? Open an [issue](https://github.com/Maomao63/jellyfin-plugin-watchlist/issues).
+Found a bug? Open an [issue](https://github.com/Maomao63/jellyfin-plugin-anime-season/issues).
 Got an idea or a question? Start a [discussion](https://github.com/Maomao63/jellyfin-plugin-watchlist/discussions).
 
 ## 📄 License

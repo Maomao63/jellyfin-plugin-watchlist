@@ -1,0 +1,41 @@
+name: Sync
+
+# Watchlist is developed in jellyfin-plugin-anime-season. This takes over new versions from there,
+# every few hours or at once with "Run workflow".
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Maomao63/jellyfin-plugin-anime-season
+          path: .other
+          persist-credentials: false
+      - run: python3 .github/sync.py .other
+      - name: Commit
+        run: |
+          rm -rf .other
+          git add -A
+          git diff --cached --quiet && exit 0
+          VERSION="$(jq -r '.[0].versions[0].version' manifest.json)"
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Watchlist $VERSION"
+          git push
+      # GitHub switches schedules off after 60 days without a commit
+      - run: gh workflow enable sync.yml --repo "$GITHUB_REPOSITORY"
