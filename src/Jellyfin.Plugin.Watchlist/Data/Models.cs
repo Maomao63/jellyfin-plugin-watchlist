@@ -12,6 +12,37 @@ public class UserWatchlist
 
     [JsonPropertyName("categories")]
     public List<Category> Categories { get; set; } = new();
+
+    /// <summary>
+    /// Gets or sets what other plugins put into this list. Missing while no plugin does.
+    /// </summary>
+    [JsonPropertyName("sources")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public List<CategorySource>? Sources { get; set; }
+}
+
+/// <summary>
+/// Remembers what one source (another plugin) added, so nothing of the user is ever touched.
+/// </summary>
+public class CategorySource
+{
+    [JsonPropertyName("key")]
+    public string Key { get; set; } = string.Empty;
+
+    [JsonPropertyName("categoryId")]
+    public Guid CategoryId { get; set; }
+
+    /// <summary>Gets or sets the items this source added and still wants.</summary>
+    [JsonPropertyName("added")]
+    public List<Guid> Added { get; set; } = new();
+
+    /// <summary>Gets or sets the items the user took out; they never come back on their own.</summary>
+    [JsonPropertyName("dismissed")]
+    public List<Guid> Dismissed { get; set; } = new();
+
+    /// <summary>Gets or sets a value indicating whether the user deleted the category.</summary>
+    [JsonPropertyName("deleted")]
+    public bool Deleted { get; set; }
 }
 
 /// <summary>

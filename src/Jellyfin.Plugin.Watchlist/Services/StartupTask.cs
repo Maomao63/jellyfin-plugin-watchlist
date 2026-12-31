@@ -1,4 +1,5 @@
 using System.Runtime.Loader;
+using Jellyfin.Plugin.Watchlist.Data;
 using MediaBrowser.Model.Tasks;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json.Linq;
@@ -14,9 +15,12 @@ public class StartupTask : IScheduledTask, IConfigurableScheduledTask
 
     private readonly ILogger<StartupTask> _logger;
 
-    public StartupTask(ILogger<StartupTask> logger)
+    public StartupTask(WatchlistStore store, ILogger<StartupTask> logger)
     {
         _logger = logger;
+
+        // Other plugins have to use the same store (and its locks) as the REST API.
+        PluginInterface.Store = store;
     }
 
     public string Name => "Watchlist: inject web UI";
